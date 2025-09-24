@@ -9,5 +9,7 @@ public class Main {
         Parc p1 = new Parc(a1, s1,400,4,true);
         System.out.println(p1.getSurveillant().getSalaire());
 
+        System.out.println(p1.getAbri().getHeureOuverture());
+        System.out.println(p1.getAbri().getHeureFermeture());
     }
 }
